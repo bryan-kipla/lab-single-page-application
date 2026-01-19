@@ -33,18 +33,7 @@ function AddProjectForm({ addProject }) {
         onChange={(e) => setDescription(e.target.value)}
         required
       />
-      <input
-        type="url"
-        placeholder="Image URL"
-        value={imageUrl}
-        onChange={(e) => setImageUrl(e.target.value)}
-      />
-      <input
-        type="url"
-        placeholder="Project Link"
-        value={link}
-        onChange={(e) => setLink(e.target.value)}
-      />
+      
       <button type="submit">Add Project</button>
     </form>
   );

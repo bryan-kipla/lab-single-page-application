@@ -11,7 +11,14 @@ function App() {
       id: 1,
       title: 'Project 1',
       description: 'A creative web design project.',
-      imageUrl: 'https://www.pexels.com/photo/man-sitting-at-desk-working-on-computers-16129688/',
+      
+      
+    },
+    {
+      id: 2,
+      title: 'Project 2',
+      description: 'Basics on web development.',
+      
       
     },
     // Add more sample projects as needed
